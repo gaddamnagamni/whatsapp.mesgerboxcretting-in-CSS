@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WhatsApp Full Chat UI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    display: flex;
+    justify-content: center;
+}
+
+/* Phone frame */
+.phone {
+    width: 360px;
+    height: 640px;
+    background: #e5ddd5;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+     background: #075E54;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+}
+
+/* Chat area */
+.chat-box {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/* Message bubbles */
+.message {
+    max-width: 75%;
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 10px;
+    font-size: 14px;
+    position: relative;
+}
+
+.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+}
+.received {
+    background: #fff;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+}
+
+/* Time */
+.time {
+    font-size: 10px;
+    color: gray;
+    text-align: right;
+    margin-top: 3px;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    padding: 8px;
+    background: #f0f0f0;
+}
+
+.input-area input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.input-area button {
+    margin-left: 5px;
+    border: none;
+   background: #25D366;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="phone">
+
+    <!-- Header -->
+    <div class="header">
+        👤 Sreeja
+    </div>
+
+    <!-- Chat messages -->
+    <div class="chat-box">
+
+        <div class="message received">
+            Hey 👋
+            <div class="time">09:00 AM</div>
+        </div>
+
+        <div class="message sent">
+            Hi! How are you?
+             <div class="time">09:01 AM</div>
+        </div>
+
+        <div class="message received">
+            I'm good 😄 What about you?
+            <div class="time">09:02 AM</div>
+        </div>
+
+        <div class="message sent">
+            Doing great! Working on a project 💻
+            <div class="time">09:05 AM</div>
+        </div>
+
+        <div class="message received">
+            Nice! Keep it up 🔥
+            <div class="time">09:06 AM</div>
+        </div>
+
+        <!-- Repeat to make it long -->
+        <div class="message sent">
+            This is a longer chat example to simulate scrolling...
+            <div class="time">09:10 AM</div>
+        </div>
+
+        <div class="message received">
+            Yes, it looks like a real WhatsApp chat UI!
+            <div class="time">09:12 AM</div>
+        </div>
+        <div class="message sent">
+            You can keep adding more messages here 👍
+            <div class="time">09:15 AM</div>
+        </div>
+
+        <div class="message received">
+            Awesome 😎
+            <div class="time">09:16 AM</div>
+        </div>
+
+    </div>
+
+    <!-- Input -->
+    <div class="input-area">
+        <input type="text" placeholder="Type a message">
+        <button>➤</button>
+    </div>
+
+</div>
+
+</body>
+</html>
